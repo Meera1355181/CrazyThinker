@@ -315,7 +315,7 @@ export default function App() {
   const renderPage = () => {
     switch (page) {
       case 'Home':
-        return <HomePage />
+        return <HomePage setPage={setPage} />
       case 'Services': // Services content is part of the Home view
         return <ServicesPage />;
       case 'Portfolio':
