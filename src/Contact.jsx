@@ -136,7 +136,7 @@ const ContactPage = () => {
             <ContactInfoItem
               icon={Mail}
               title="Email Us Directly"
-              value="meerasroya11117575@gmail.com"
+              value="crazythinker.webstudio@gmail.com"
             />
             <ContactInfoItem
               icon={MapPin}
@@ -166,7 +166,7 @@ const ContactPage = () => {
             Your vision is just a call or an email away from becoming a reality. Reach out today and let's start planning.
           </p>
           <a
-            href="meerasroya11117575@gmail.com"
+            href="crazythinker.webstudio@gmail.com"
             className="inline-flex items-center gap-3 bg-sky-500 hover:bg-sky-600 px-8 py-4 rounded-full text-lg font-bold shadow-xl shadow-sky-500/20 transition transform hover:scale-105"
           >
             <Mail size={20} /> Send Email
