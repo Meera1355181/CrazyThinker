@@ -118,7 +118,7 @@ const ContactPage = () => {
       </section>
 
       {/* 2. Contact Grid: Form and Info */}
-      <section className="max-w-6xl mx-auto px-6 mb-20">
+      <section className="max-w-7xl mx-auto px-6 mb-20">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
 
           {/* Contact Form (2/3 width on large screens) */}

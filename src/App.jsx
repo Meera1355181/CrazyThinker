@@ -291,6 +291,7 @@ const Footer = ({ setPage }) => {
           <ul className="space-y-3 text-gray-300">
             <li className="flex items-center gap-2">📞 <a href="tel:+91 8872488038" className="hover:text-sky-400 transition">8872488038</a></li>
             <li className="flex items-center gap-2">📧 <a href="crazythinker.webstudio@gmail.com" className="hover:text-sky-400 transition">crazythinker.webstudio@gmail.com</a></li>
+            <li className="flex items-center gap-2">📷 <a href="crazythinker.webstudio@gmail.com" className="hover:text-sky-400 transition">@crazy_thinker_web_studio</a></li>
             <li className="flex items-center gap-2">📍 Mukerian, Punjab, IN</li>
           </ul>
         </div>
