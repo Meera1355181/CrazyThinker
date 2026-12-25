@@ -41,4 +41,4 @@ npm run dev
 
 # 👨‍💻 Developer
 
-Created by Meera
+Created by <h3>Meera</h3>
