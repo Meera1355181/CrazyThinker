@@ -23,7 +23,7 @@ Engaging user experience
 
 # 🌐 Live Demo
 
-View Live Project
+View Live Project: https://crazythinker.netlify.app/
 
 # ⚙️ Installation
 
