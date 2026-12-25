@@ -28,7 +28,7 @@ View Live Project
 # ⚙️ Installation
 
 -Clone the repository:
-git clone YOUR_REPOSITORY_URL
+git clone https://crazythinker.netlify.app/
 
 -Navigate into the folder:
 cd CrazyThinker
